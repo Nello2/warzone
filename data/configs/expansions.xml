@@ -1,0 +1,2020 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- edited with XMLSpy v2011 rel. 2 (http://www.altova.com) by TeaM DJiNN (TeaM DJiNN) -->
+<expansions xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<expansion id="71">
+		<shopCategory>expansion</shopCategory>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>playMoney</type>
+					<count>45000</count>
+				</purchaseItem>
+			</purchase>
+			<purchase id="1">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>500</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<requirements>
+			<needLevel>20</needLevel>
+		</requirements>
+	</expansion>
+	<expansion id="96">
+		<shopCategory>expansion</shopCategory>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>playMoney</type>
+					<count>100000</count>
+				</purchaseItem>
+			</purchase>
+			<purchase id="1">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>500</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<requirements>
+			<needLevel>21</needLevel>
+		</requirements>
+	</expansion>
+	<expansion id="97">
+		<shopCategory>expansion</shopCategory>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>playMoney</type>
+					<count>45000</count>
+				</purchaseItem>
+			</purchase>
+			<purchase id="1">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>500</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<requirements>
+			<needLevel>20</needLevel>
+		</requirements>
+	</expansion>
+	<expansion id="125">
+		<shopCategory>expansion</shopCategory>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>playMoney</type>
+					<count>45000</count>
+				</purchaseItem>
+			</purchase>
+			<purchase id="1">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>500</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<requirements>
+			<needLevel>20</needLevel>
+		</requirements>
+	</expansion>
+	<expansion id="126">
+		<shopCategory>expansion</shopCategory>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>playMoney</type>
+					<count>45000</count>
+				</purchaseItem>
+			</purchase>
+			<purchase id="1">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>500</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<requirements>
+			<needLevel>20</needLevel>
+		</requirements>
+	</expansion>
+	<expansion id="127">
+		<shopCategory>expansion</shopCategory>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>playMoney</type>
+					<count>45000</count>
+				</purchaseItem>
+			</purchase>
+			<purchase id="1">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>500</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<requirements>
+			<needLevel>20</needLevel>
+		</requirements>
+	</expansion>
+	<expansion id="158">
+		<shopCategory>expansion</shopCategory>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>playMoney</type>
+					<count>45000</count>
+				</purchaseItem>
+			</purchase>
+			<purchase id="1">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>500</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<requirements>
+			<needLevel>20</needLevel>
+		</requirements>
+	</expansion>
+	<expansion id="159">
+		<shopCategory>expansion</shopCategory>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>playMoney</type>
+					<count>45000</count>
+				</purchaseItem>
+			</purchase>
+			<purchase id="1">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>500</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<requirements>
+			<needLevel>20</needLevel>
+		</requirements>
+	</expansion>
+	<expansion id="160">
+		<shopCategory>expansion</shopCategory>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>playMoney</type>
+					<count>45000</count>
+				</purchaseItem>
+			</purchase>
+			<purchase id="1">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>500</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<requirements>
+			<needLevel>20</needLevel>
+		</requirements>
+	</expansion>
+	<expansion id="161">
+		<shopCategory>expansion</shopCategory>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>playMoney</type>
+					<count>45000</count>
+				</purchaseItem>
+			</purchase>
+			<purchase id="1">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>500</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<requirements>
+			<needLevel>20</needLevel>
+		</requirements>
+	</expansion>
+	<expansion id="195">
+		<shopCategory>expansion</shopCategory>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>playMoney</type>
+					<count>45000</count>
+				</purchaseItem>
+			</purchase>
+			<purchase id="1">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>500</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<requirements>
+			<needLevel>20</needLevel>
+		</requirements>
+	</expansion>
+	<expansion id="196">
+		<shopCategory>expansion</shopCategory>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>playMoney</type>
+					<count>45000</count>
+				</purchaseItem>
+			</purchase>
+			<purchase id="1">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>500</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<requirements>
+			<needLevel>20</needLevel>
+		</requirements>
+	</expansion>
+	<expansion id="197">
+		<shopCategory>expansion</shopCategory>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>playMoney</type>
+					<count>39000</count>
+				</purchaseItem>
+			</purchase>
+			<purchase id="1">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>200</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<requirements>
+			<needLevel>19</needLevel>
+		</requirements>
+	</expansion>
+	<expansion id="198">
+		<shopCategory>expansion</shopCategory>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>playMoney</type>
+					<count>45000</count>
+				</purchaseItem>
+			</purchase>
+			<purchase id="1">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>500</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<requirements>
+			<needLevel>20</needLevel>
+		</requirements>
+	</expansion>
+	<expansion id="199">
+		<shopCategory>expansion</shopCategory>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>playMoney</type>
+					<count>45000</count>
+				</purchaseItem>
+			</purchase>
+			<purchase id="1">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>500</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<requirements>
+			<needLevel>20</needLevel>
+		</requirements>
+	</expansion>
+	<expansion id="236">
+		<shopCategory>expansion</shopCategory>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>playMoney</type>
+					<count>45000</count>
+				</purchaseItem>
+			</purchase>
+			<purchase id="1">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>500</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<requirements>
+			<needLevel>20</needLevel>
+		</requirements>
+	</expansion>
+	<expansion id="237">
+		<shopCategory>expansion</shopCategory>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>playMoney</type>
+					<count>45000</count>
+				</purchaseItem>
+			</purchase>
+			<purchase id="1">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>500</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<requirements>
+			<needLevel>20</needLevel>
+		</requirements>
+	</expansion>
+	<expansion id="238">
+		<shopCategory>expansion</shopCategory>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>playMoney</type>
+					<count>45000</count>
+				</purchaseItem>
+			</purchase>
+			<purchase id="1">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>250</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<requirements>
+			<needLevel>20</needLevel>
+		</requirements>
+	</expansion>
+	<expansion id="239">
+		<shopCategory>expansion</shopCategory>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>playMoney</type>
+					<count>27000</count>
+				</purchaseItem>
+			</purchase>
+			<purchase id="1">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>150</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<requirements>
+			<needLevel>12</needLevel>
+		</requirements>
+	</expansion>
+	<expansion id="240">
+		<shopCategory>expansion</shopCategory>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>playMoney</type>
+					<count>45000</count>
+				</purchaseItem>
+			</purchase>
+			<purchase id="1">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>250</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<requirements>
+			<needLevel>13</needLevel>
+		</requirements>
+	</expansion>
+	<expansion id="241">
+		<shopCategory>expansion</shopCategory>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>playMoney</type>
+					<count>45000</count>
+				</purchaseItem>
+			</purchase>
+			<purchase id="1">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>500</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<requirements>
+			<needLevel>20</needLevel>
+		</requirements>
+	</expansion>
+	<expansion id="281">
+		<shopCategory>expansion</shopCategory>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>playMoney</type>
+					<count>45000</count>
+				</purchaseItem>
+			</purchase>
+			<purchase id="1">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>500</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<requirements>
+			<needLevel>20</needLevel>
+		</requirements>
+	</expansion>
+	<expansion id="282">
+		<shopCategory>expansion</shopCategory>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>playMoney</type>
+					<count>45000</count>
+				</purchaseItem>
+			</purchase>
+			<purchase id="1">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>500</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<requirements>
+			<needLevel>20</needLevel>
+		</requirements>
+	</expansion>
+	<expansion id="283">
+		<shopCategory>expansion</shopCategory>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>playMoney</type>
+					<count>38000</count>
+				</purchaseItem>
+			</purchase>
+			<purchase id="1">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>200</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<requirements>
+			<needLevel>20</needLevel>
+		</requirements>
+	</expansion>
+	<expansion id="284">
+		<shopCategory>expansion</shopCategory>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>playMoney</type>
+					<count>12000</count>
+				</purchaseItem>
+			</purchase>
+			<purchase id="1">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>120</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<requirements>
+			<needLevel>7</needLevel>
+		</requirements>
+	</expansion>
+	<expansion id="285">
+		<shopCategory>expansion</shopCategory>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>playMoney</type>
+					<count>13000</count>
+				</purchaseItem>
+			</purchase>
+			<purchase id="1">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>130</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<requirements>
+			<needLevel>7</needLevel>
+		</requirements>
+	</expansion>
+	<expansion id="286">
+		<shopCategory>expansion</shopCategory>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>playMoney</type>
+					<count>45000</count>
+				</purchaseItem>
+			</purchase>
+			<purchase id="1">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>250</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<requirements>
+			<needLevel>14</needLevel>
+		</requirements>
+	</expansion>
+	<expansion id="287">
+		<shopCategory>expansion</shopCategory>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>playMoney</type>
+					<count>45000</count>
+				</purchaseItem>
+			</purchase>
+			<purchase id="1">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>500</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<requirements>
+			<needLevel>20</needLevel>
+		</requirements>
+	</expansion>
+	<expansion id="330">
+		<shopCategory>expansion</shopCategory>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>playMoney</type>
+					<count>45000</count>
+				</purchaseItem>
+			</purchase>
+			<purchase id="1">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>500</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<requirements>
+			<needLevel>20</needLevel>
+		</requirements>
+	</expansion>
+	<expansion id="331">
+		<shopCategory>expansion</shopCategory>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>playMoney</type>
+					<count>45000</count>
+				</purchaseItem>
+			</purchase>
+			<purchase id="1">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>500</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<requirements>
+			<needLevel>20</needLevel>
+		</requirements>
+	</expansion>
+	<expansion id="332">
+		<shopCategory>expansion</shopCategory>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>playMoney</type>
+					<count>37000</count>
+				</purchaseItem>
+			</purchase>
+			<purchase id="1">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>200</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<requirements>
+			<needLevel>19</needLevel>
+		</requirements>
+	</expansion>
+	<expansion id="333">
+		<shopCategory>expansion</shopCategory>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>playMoney</type>
+					<count>13000</count>
+				</purchaseItem>
+			</purchase>
+			<purchase id="1">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>130</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<requirements>
+			<needLevel>5</needLevel>
+		</requirements>
+	</expansion>
+	<expansion id="334">
+		<shopCategory>expansion</shopCategory>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>playMoney</type>
+					<count>2000</count>
+				</purchaseItem>
+			</purchase>
+			<purchase id="1">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>8</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<requirements>
+			<needLevel>3</needLevel>
+		</requirements>
+	</expansion>
+	<expansion id="335">
+		<shopCategory>expansion</shopCategory>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>playMoney</type>
+					<count>10000</count>
+				</purchaseItem>
+			</purchase>
+			<purchase id="1">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>100</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<requirements>
+			<needLevel>5</needLevel>
+		</requirements>
+	</expansion>
+	<expansion id="336">
+		<shopCategory>expansion</shopCategory>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>playMoney</type>
+					<count>32000</count>
+				</purchaseItem>
+			</purchase>
+			<purchase id="1">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>250</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<requirements>
+			<needLevel>15</needLevel>
+		</requirements>
+	</expansion>
+	<expansion id="337">
+		<shopCategory>expansion</shopCategory>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>playMoney</type>
+					<count>45000</count>
+				</purchaseItem>
+			</purchase>
+			<purchase id="1">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>500</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<requirements>
+			<needLevel>20</needLevel>
+		</requirements>
+	</expansion>
+	<expansion id="383">
+		<shopCategory>expansion</shopCategory>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>playMoney</type>
+					<count>45000</count>
+				</purchaseItem>
+			</purchase>
+			<purchase id="1">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>500</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<requirements>
+			<needLevel>20</needLevel>
+		</requirements>
+	</expansion>
+	<expansion id="384">
+		<shopCategory>expansion</shopCategory>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>playMoney</type>
+					<count>26000</count>
+				</purchaseItem>
+			</purchase>
+			<purchase id="1">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>250</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<requirements>
+			<needLevel>11</needLevel>
+		</requirements>
+	</expansion>
+	<expansion id="385">
+		<shopCategory>expansion</shopCategory>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>playMoney</type>
+					<count>36000</count>
+				</purchaseItem>
+			</purchase>
+			<purchase id="1">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>200</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<requirements>
+			<needLevel>18</needLevel>
+		</requirements>
+	</expansion>
+	<expansion id="386">
+		<shopCategory>expansion</shopCategory>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>playMoney</type>
+					<count>9000</count>
+				</purchaseItem>
+			</purchase>
+			<purchase id="1">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>90</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<requirements>
+			<needLevel>6</needLevel>
+		</requirements>
+	</expansion>
+	<expansion id="387">
+		<shopCategory>expansion</shopCategory>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>playMoney</type>
+					<count>45000</count>
+				</purchaseItem>
+			</purchase>
+			<purchase id="1">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>500</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<requirements>
+			<needLevel>20</needLevel>
+		</requirements>
+	</expansion>
+	<expansion id="388">
+		<shopCategory>expansion</shopCategory>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>playMoney</type>
+					<count>2000</count>
+				</purchaseItem>
+			</purchase>
+			<purchase id="1">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>10</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<requirements>
+			<needLevel>1</needLevel>
+		</requirements>
+	</expansion>
+	<expansion id="389">
+		<shopCategory>expansion</shopCategory>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>playMoney</type>
+					<count>12500</count>
+				</purchaseItem>
+			</purchase>
+			<purchase id="1">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>120</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<requirements>
+			<needLevel>5</needLevel>
+		</requirements>
+	</expansion>
+	<expansion id="390">
+		<shopCategory>expansion</shopCategory>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>playMoney</type>
+					<count>28000</count>
+				</purchaseItem>
+			</purchase>
+			<purchase id="1">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>250</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<requirements>
+			<needLevel>15</needLevel>
+		</requirements>
+	</expansion>
+	<expansion id="391">
+		<shopCategory>expansion</shopCategory>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>playMoney</type>
+					<count>45000</count>
+				</purchaseItem>
+			</purchase>
+			<purchase id="1">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>500</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<requirements>
+			<needLevel>20</needLevel>
+		</requirements>
+	</expansion>
+	<expansion id="440">
+		<shopCategory>expansion</shopCategory>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>playMoney</type>
+					<count>45000</count>
+				</purchaseItem>
+			</purchase>
+			<purchase id="1">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>500</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<requirements>
+			<needLevel>20</needLevel>
+		</requirements>
+	</expansion>
+	<expansion id="441">
+		<shopCategory>expansion</shopCategory>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>playMoney</type>
+					<count>45000</count>
+				</purchaseItem>
+			</purchase>
+			<purchase id="1">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>500</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<requirements>
+			<needLevel>20</needLevel>
+		</requirements>
+	</expansion>
+	<expansion id="442">
+		<shopCategory>expansion</shopCategory>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>playMoney</type>
+					<count>35000</count>
+				</purchaseItem>
+			</purchase>
+			<purchase id="1">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>200</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<requirements>
+			<needLevel>17</needLevel>
+		</requirements>
+	</expansion>
+	<expansion id="443">
+		<shopCategory>expansion</shopCategory>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>playMoney</type>
+					<count>28000</count>
+				</purchaseItem>
+			</purchase>
+			<purchase id="1">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>170</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<requirements>
+			<needLevel>9</needLevel>
+		</requirements>
+	</expansion>
+	<expansion id="444">
+		<shopCategory>expansion</shopCategory>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>playMoney</type>
+					<count>45000</count>
+				</purchaseItem>
+			</purchase>
+			<purchase id="1">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>500</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<requirements>
+			<needLevel>20</needLevel>
+		</requirements>
+	</expansion>
+	<expansion id="445">
+		<shopCategory>expansion</shopCategory>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>playMoney</type>
+					<count>45000</count>
+				</purchaseItem>
+			</purchase>
+			<purchase id="1">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>500</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<requirements>
+			<needLevel>20</needLevel>
+		</requirements>
+	</expansion>
+	<expansion id="446">
+		<shopCategory>expansion</shopCategory>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>playMoney</type>
+					<count>15000</count>
+				</purchaseItem>
+			</purchase>
+			<purchase id="1">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>240</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<requirements>
+			<needLevel>5</needLevel>
+		</requirements>
+	</expansion>
+	<expansion id="447">
+		<shopCategory>expansion</shopCategory>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>playMoney</type>
+					<count>28000</count>
+				</purchaseItem>
+			</purchase>
+			<purchase id="1">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>320</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<requirements>
+			<needLevel>15</needLevel>
+		</requirements>
+	</expansion>
+	<expansion id="448">
+		<shopCategory>expansion</shopCategory>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>playMoney</type>
+					<count>45000</count>
+				</purchaseItem>
+			</purchase>
+			<purchase id="1">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>500</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<requirements>
+			<needLevel>20</needLevel>
+		</requirements>
+	</expansion>
+	<expansion id="449">
+		<shopCategory>expansion</shopCategory>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>playMoney</type>
+					<count>45000</count>
+				</purchaseItem>
+			</purchase>
+			<purchase id="1">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>500</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<requirements>
+			<needLevel>20</needLevel>
+		</requirements>
+	</expansion>
+	<expansion id="502">
+		<shopCategory>expansion</shopCategory>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>playMoney</type>
+					<count>45000</count>
+				</purchaseItem>
+			</purchase>
+			<purchase id="1">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>500</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<requirements>
+			<needLevel>20</needLevel>
+		</requirements>
+	</expansion>
+	<expansion id="503">
+		<shopCategory>expansion</shopCategory>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>playMoney</type>
+					<count>45000</count>
+				</purchaseItem>
+			</purchase>
+			<purchase id="1">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>500</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<requirements>
+			<needLevel>20</needLevel>
+		</requirements>
+	</expansion>
+	<expansion id="504">
+		<shopCategory>expansion</shopCategory>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>playMoney</type>
+					<count>45000</count>
+				</purchaseItem>
+			</purchase>
+			<purchase id="1">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>200</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<requirements>
+			<needLevel>20</needLevel>
+		</requirements>
+	</expansion>
+	<expansion id="505">
+		<shopCategory>expansion</shopCategory>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>playMoney</type>
+					<count>14000</count>
+				</purchaseItem>
+			</purchase>
+			<purchase id="1">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>140</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<requirements>
+			<needLevel>6</needLevel>
+		</requirements>
+	</expansion>
+	<expansion id="506">
+		<shopCategory>expansion</shopCategory>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>playMoney</type>
+					<count>45000</count>
+				</purchaseItem>
+			</purchase>
+			<purchase id="1">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>500</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<requirements>
+			<needLevel>20</needLevel>
+		</requirements>
+	</expansion>
+	<expansion id="507">
+		<shopCategory>expansion</shopCategory>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>playMoney</type>
+					<count>12000</count>
+				</purchaseItem>
+			</purchase>
+			<purchase id="1">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>240</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<requirements>
+			<needLevel>6</needLevel>
+		</requirements>
+	</expansion>
+	<expansion id="508">
+		<shopCategory>expansion</shopCategory>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>playMoney</type>
+					<count>29000</count>
+				</purchaseItem>
+			</purchase>
+			<purchase id="1">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>180</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<requirements>
+			<needLevel>15</needLevel>
+		</requirements>
+	</expansion>
+	<expansion id="509">
+		<shopCategory>expansion</shopCategory>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>playMoney</type>
+					<count>45000</count>
+				</purchaseItem>
+			</purchase>
+			<purchase id="1">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>500</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<requirements>
+			<needLevel>20</needLevel>
+		</requirements>
+	</expansion>
+	<expansion id="510">
+		<shopCategory>expansion</shopCategory>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>playMoney</type>
+					<count>45000</count>
+				</purchaseItem>
+			</purchase>
+			<purchase id="1">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>500</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<requirements>
+			<needLevel>20</needLevel>
+		</requirements>
+	</expansion>
+	<expansion id="568">
+		<shopCategory>expansion</shopCategory>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>playMoney</type>
+					<count>45000</count>
+				</purchaseItem>
+			</purchase>
+			<purchase id="1">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>500</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<requirements>
+			<needLevel>20</needLevel>
+		</requirements>
+	</expansion>
+	<expansion id="569">
+		<shopCategory>expansion</shopCategory>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>playMoney</type>
+					<count>45000</count>
+				</purchaseItem>
+			</purchase>
+			<purchase id="1">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>500</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<requirements>
+			<needLevel>20</needLevel>
+		</requirements>
+	</expansion>
+	<expansion id="570">
+		<shopCategory>expansion</shopCategory>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>playMoney</type>
+					<count>24000</count>
+				</purchaseItem>
+			</purchase>
+			<purchase id="1">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>270</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<requirements>
+			<needLevel>17</needLevel>
+		</requirements>
+	</expansion>
+	<expansion id="571">
+		<shopCategory>expansion</shopCategory>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>playMoney</type>
+					<count>11000</count>
+				</purchaseItem>
+			</purchase>
+			<purchase id="1">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>110</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<requirements>
+			<needLevel>5</needLevel>
+		</requirements>
+	</expansion>
+	<expansion id="572">
+		<shopCategory>expansion</shopCategory>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>playMoney</type>
+					<count>12000</count>
+				</purchaseItem>
+			</purchase>
+			<purchase id="1">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>240</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<requirements>
+			<needLevel>6</needLevel>
+		</requirements>
+	</expansion>
+	<expansion id="573">
+		<shopCategory>expansion</shopCategory>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>playMoney</type>
+					<count>45000</count>
+				</purchaseItem>
+			</purchase>
+			<purchase id="1">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>500</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<requirements>
+			<needLevel>20</needLevel>
+		</requirements>
+	</expansion>
+	<expansion id="574">
+		<shopCategory>expansion</shopCategory>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>playMoney</type>
+					<count>45000</count>
+				</purchaseItem>
+			</purchase>
+			<purchase id="1">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>500</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<requirements>
+			<needLevel>20</needLevel>
+		</requirements>
+	</expansion>
+	<expansion id="575">
+		<shopCategory>expansion</shopCategory>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>playMoney</type>
+					<count>45000</count>
+				</purchaseItem>
+			</purchase>
+			<purchase id="1">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>500</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<requirements>
+			<needLevel>20</needLevel>
+		</requirements>
+	</expansion>
+	<expansion id="638">
+		<shopCategory>expansion</shopCategory>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>playMoney</type>
+					<count>45000</count>
+				</purchaseItem>
+			</purchase>
+			<purchase id="1">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>500</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<requirements>
+			<needLevel>20</needLevel>
+		</requirements>
+	</expansion>
+	<expansion id="639">
+		<shopCategory>expansion</shopCategory>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>playMoney</type>
+					<count>23000</count>
+				</purchaseItem>
+			</purchase>
+			<purchase id="1">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>300</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<requirements>
+			<needLevel>20</needLevel>
+		</requirements>
+	</expansion>
+	<expansion id="640">
+		<shopCategory>expansion</shopCategory>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>playMoney</type>
+					<count>16000</count>
+				</purchaseItem>
+			</purchase>
+			<purchase id="1">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>190</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<requirements>
+			<needLevel>12</needLevel>
+		</requirements>
+	</expansion>
+	<expansion id="641">
+		<shopCategory>expansion</shopCategory>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>playMoney</type>
+					<count>21000</count>
+				</purchaseItem>
+			</purchase>
+			<purchase id="1">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>130</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<requirements>
+			<needLevel>8</needLevel>
+		</requirements>
+	</expansion>
+	<expansion id="642">
+		<shopCategory>expansion</shopCategory>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>playMoney</type>
+					<count>45000</count>
+				</purchaseItem>
+			</purchase>
+			<purchase id="1">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>500</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<requirements>
+			<needLevel>20</needLevel>
+		</requirements>
+	</expansion>
+	<expansion id="643">
+		<shopCategory>expansion</shopCategory>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>playMoney</type>
+					<count>45000</count>
+				</purchaseItem>
+			</purchase>
+			<purchase id="1">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>500</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<requirements>
+			<needLevel>20</needLevel>
+		</requirements>
+	</expansion>
+	<expansion id="644">
+		<shopCategory>expansion</shopCategory>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>playMoney</type>
+					<count>45000</count>
+				</purchaseItem>
+			</purchase>
+			<purchase id="1">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>500</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<requirements>
+			<needLevel>20</needLevel>
+		</requirements>
+	</expansion>
+	<expansion id="712">
+		<shopCategory>expansion</shopCategory>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>playMoney</type>
+					<count>23000</count>
+				</purchaseItem>
+			</purchase>
+			<purchase id="1">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>400</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<requirements>
+			<needLevel>20</needLevel>
+		</requirements>
+	</expansion>
+	<expansion id="713">
+		<shopCategory>expansion</shopCategory>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>playMoney</type>
+					<count>12000</count>
+				</purchaseItem>
+			</purchase>
+			<purchase id="1">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>400</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<requirements>
+			<needLevel>13</needLevel>
+		</requirements>
+	</expansion>
+	<expansion id="714">
+		<shopCategory>expansion</shopCategory>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>playMoney</type>
+					<count>32000</count>
+				</purchaseItem>
+			</purchase>
+			<purchase id="1">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>240</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<requirements>
+			<needLevel>16</needLevel>
+		</requirements>
+	</expansion>
+	<expansion id="715">
+		<shopCategory>expansion</shopCategory>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>playMoney</type>
+					<count>45000</count>
+				</purchaseItem>
+			</purchase>
+			<purchase id="1">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>500</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<requirements>
+			<needLevel>20</needLevel>
+		</requirements>
+	</expansion>
+	<expansion id="716">
+		<shopCategory>expansion</shopCategory>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>playMoney</type>
+					<count>45000</count>
+				</purchaseItem>
+			</purchase>
+			<purchase id="1">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>500</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<requirements>
+			<needLevel>20</needLevel>
+		</requirements>
+	</expansion>
+	<expansion id="717">
+		<shopCategory>expansion</shopCategory>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>playMoney</type>
+					<count>45000</count>
+				</purchaseItem>
+			</purchase>
+			<purchase id="1">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>500</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<requirements>
+			<needLevel>20</needLevel>
+		</requirements>
+	</expansion>
+	<expansion id="790">
+		<shopCategory>expansion</shopCategory>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>playMoney</type>
+					<count>20000</count>
+				</purchaseItem>
+			</purchase>
+			<purchase id="1">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>500</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<requirements>
+			<needLevel>15</needLevel>
+		</requirements>
+	</expansion>
+	<expansion id="791">
+		<shopCategory>expansion</shopCategory>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>playMoney</type>
+					<count>23000</count>
+				</purchaseItem>
+			</purchase>
+			<purchase id="1">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>300</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<requirements>
+			<needLevel>20</needLevel>
+		</requirements>
+	</expansion>
+	<expansion id="792">
+		<shopCategory>expansion</shopCategory>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>playMoney</type>
+					<count>30000</count>
+				</purchaseItem>
+			</purchase>
+			<purchase id="1">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>330</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<requirements>
+			<needLevel>15</needLevel>
+		</requirements>
+	</expansion>
+	<expansion id="793">
+		<shopCategory>expansion</shopCategory>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>playMoney</type>
+					<count>45000</count>
+				</purchaseItem>
+			</purchase>
+			<purchase id="1">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>500</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<requirements>
+			<needLevel>20</needLevel>
+		</requirements>
+	</expansion>
+	<expansion id="794">
+		<shopCategory>expansion</shopCategory>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>playMoney</type>
+					<count>45000</count>
+				</purchaseItem>
+			</purchase>
+			<purchase id="1">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>500</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<requirements>
+			<needLevel>20</needLevel>
+		</requirements>
+	</expansion>
+	<expansion id="872">
+		<shopCategory>expansion</shopCategory>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>playMoney</type>
+					<count>23000</count>
+				</purchaseItem>
+			</purchase>
+			<purchase id="1">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>500</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<requirements>
+			<needLevel>20</needLevel>
+		</requirements>
+	</expansion>
+	<expansion id="873">
+		<shopCategory>expansion</shopCategory>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>playMoney</type>
+					<count>45000</count>
+				</purchaseItem>
+			</purchase>
+			<purchase id="1">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>500</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<requirements>
+			<needLevel>20</needLevel>
+		</requirements>
+	</expansion>
+	<expansion id="874">
+		<shopCategory>expansion</shopCategory>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>playMoney</type>
+					<count>45000</count>
+				</purchaseItem>
+			</purchase>
+			<purchase id="1">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>500</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<requirements>
+			<needLevel>20</needLevel>
+		</requirements>
+	</expansion>
+	<expansion id="875">
+		<shopCategory>expansion</shopCategory>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>playMoney</type>
+					<count>45000</count>
+				</purchaseItem>
+			</purchase>
+			<purchase id="1">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>500</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<requirements>
+			<needLevel>20</needLevel>
+		</requirements>
+	</expansion>
+	<expansion id="958">
+		<shopCategory>expansion</shopCategory>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>playMoney</type>
+					<count>45000</count>
+				</purchaseItem>
+			</purchase>
+			<purchase id="1">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>500</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<requirements>
+			<needLevel>20</needLevel>
+		</requirements>
+	</expansion>
+	<expansion id="959">
+		<shopCategory>expansion</shopCategory>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>playMoney</type>
+					<count>45000</count>
+				</purchaseItem>
+			</purchase>
+			<purchase id="1">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>500</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<requirements>
+			<needLevel>20</needLevel>
+		</requirements>
+	</expansion>
+	<expansion id="960">
+		<shopCategory>expansion</shopCategory>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>playMoney</type>
+					<count>45000</count>
+				</purchaseItem>
+			</purchase>
+			<purchase id="1">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>500</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<requirements>
+			<needLevel>20</needLevel>
+		</requirements>
+	</expansion>
+	<expansion id="1048">
+		<shopCategory>expansion</shopCategory>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>playMoney</type>
+					<count>45000</count>
+				</purchaseItem>
+			</purchase>
+			<purchase id="1">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>500</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<requirements>
+			<needLevel>20</needLevel>
+		</requirements>
+	</expansion>
+	<expansion id="1049">
+		<shopCategory>expansion</shopCategory>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>playMoney</type>
+					<count>45000</count>
+				</purchaseItem>
+			</purchase>
+			<purchase id="1">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>500</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<requirements>
+			<needLevel>20</needLevel>
+		</requirements>
+	</expansion>
+	<expansion id="1142">
+		<shopCategory>expansion</shopCategory>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>playMoney</type>
+					<count>45000</count>
+				</purchaseItem>
+			</purchase>
+			<purchase id="1">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>500</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<requirements>
+			<needLevel>20</needLevel>
+		</requirements>
+	</expansion>
+	<default>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>playMoney</type>
+					<count>35000</count>
+				</purchaseItem>
+			</purchase>
+			<purchase id="1">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>70</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+	</default>
+</expansions>

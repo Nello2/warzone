@@ -1,0 +1,18 @@
+<!-- edited with XMLSpy v2011 sp1 (http://www.altova.com) by ey (ey) -->
+<items xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../data/units.xsd">
+	<resource>
+		<type>playMoney</type>
+		<quantity>2400</quantity>
+		<priceReal>10</priceReal>
+	</resource>
+	<resource>
+		<type>fuel</type>
+		<quantity>375</quantity>
+		<priceReal>10</priceReal>
+	</resource>
+	<resource>
+		<type>iron</type>
+		<quantity>45</quantity>
+		<priceReal>10</priceReal>
+	</resource>
+</items>

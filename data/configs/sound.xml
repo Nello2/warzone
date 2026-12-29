@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- edited with XMLSpy v2011 rel. 2 (http://www.altova.com) by TeaM DJiNN (TeaM DJiNN) -->
+<sounds>
+	<presets>
+		<preset id="music" channel="music">
+			<sound id="main_theme" alias="build_theme_1_final.mp3" url="audio/music/build_theme_1_final.mp3" wait_loading="1" restart_sound="0" fade="1"/>
+			<sound id="battle_theme" alias="back_theme4_live_guitars.mp3" url="audio/music/back_theme4_live_guitars.mp3" wait_loading="1" restart_sound="0" fade="1"/>
+		</preset>
+		<preset id="ui" channel="ui">
+			<sound id="bonus_heal" alias="heal.mp3" load="always" url="audio/battle/heal.mp3"/>
+			<sound id="bonus_airstrike" alias="airstrike.mp3" load="always" url="audio/battle/airstrike.mp3"/>
+			<sound id="bonus_evacuate" alias="evacuate.mp3" load="always" url="audio/battle/evacuate.mp3"/>
+			<sound id="window_show" alias="window_open.mp3" load="always" url="audio/sounds/window_open.mp3"/>
+			<sound id="window_hide" alias="window_close.mp3" load="always" url="audio/sounds/window_close.mp3"/>
+			<sound id="buy_object" alias="cash_register.mp3" load="always" url="audio/sounds/cash_register.mp3"/>
+			<sound id="click_buildings" alias="click_buildings.mp3" load="always" url="audio/sounds/click_buildings.mp3"/>
+			<sound id="coin_take" alias="coin_take.mp3" load="always" url="audio/sounds/coin_take.mp3"/>
+			<sound id="get_energy" alias="get_energy.mp3" load="always" url="audio/sounds/get_energy.mp3"/>
+			<sound id="get_exp" alias="get_exp.mp3" load="always" url="audio/sounds/get_exp.mp3"/>
+			<sound id="get_item" alias="get_item.mp3" load="always" url="audio/sounds/get_item.mp3"/>
+			<sound id="oil_take" alias="oil_take.mp3" load="always" url="audio/sounds/oil_take.mp3"/>
+			<sound id="ore_take" alias="ore_take.mp3" load="always" url="audio/sounds/ore_take.mp3"/>
+			<sound id="predmet_sklad" alias="predmet_sklad.mp3" load="always" url="audio/sounds/predmet_sklad.mp3"/>
+			<sound id="unit_put" alias="unit_put1.mp3" load="always" url="audio/sounds/unit_put1.mp3"/>
+			<sound id="vipadanie_bonusov" alias="vipadanie_bonusov.mp3" load="always" url="audio/sounds/vipadanie_bonusov.mp3"/>
+			<sound id="button_click" alias="click1.mp3" load="always" url="audio/sounds/click1.mp3"/>
+			<sound id="construct" alias="construct.mp3" load="always" url="audio/sounds/construct.mp3"/>
+			<sound id="tree_tehnika" alias="tree_tehnika.mp3" load="always" url="audio/sounds/tree_tehnika.mp3"/>
+			<sound id="mission_win" alias="win1.mp3" url="audio/music/win1.mp3"/>
+			<sound id="mission_lose" alias="lose1.mp3" url="audio/music/lose1.mp3"/>
+			<sound id="quest_dialog" alias="quest_ok.mp3" url="audio/music/quest_ok.mp3"/>
+		</preset>
+		<preset id="soldat_young" channel="speak">
+			<sound id="click" alias="soldat_young_click1.mp3" url="audio/units/soldat_young/soldat_young_click1.mp3"/>
+			<sound id="click" alias="soldat_young_click2.mp3" url="audio/units/soldat_young/soldat_young_click2.mp3"/>
+			<sound id="damage" alias="soldat_young_damage.mp3" url="audio/units/soldat_young/soldat_young_damage.mp3"/>
+			<sound id="death" alias="soldat_young_death.mp3" url="audio/units/soldat_young/soldat_young_death.mp3"/>
+			<sound id="fire" alias="soldat_young_fire1.mp3" url="audio/units/soldat_young/soldat_young_fire1.mp3"/>
+			<sound id="fire" alias="soldat_young_fire2.mp3" url="audio/units/soldat_young/soldat_young_fire2.mp3"/>
+			<sound id="kill" alias="soldat_young_kill.mp3" url="audio/units/soldat_young/soldat_young_kill.mp3"/>
+			<sound id="order" alias="soldat_young_order.mp3" url="audio/units/soldat_young/soldat_young_order.mp3"/>
+			<sound id="sniper" alias="soldat_young_sniper.mp3" url="audio/units/soldat_young/soldat_young_sniper.mp3"/>
+			<sound id="shoot" alias="sniper_shot1.mp3" url="audio/battle/sniper_shot1.mp3" channel="battle"/>
+			<sound id="shoot" alias="sniper_shot2.mp3" url="audio/battle/sniper_shot2.mp3" channel="battle"/>
+			<sound id="shoot" alias="sniper_shot3.mp3" url="audio/battle/sniper_shot3.mp3" channel="battle"/>
+			<sound id="shoot" alias="sniper_shot4.mp3" url="audio/battle/sniper_shot4.mp3" channel="battle"/>
+		</preset>
+		<preset id="soldat_radio" channel="speak">
+			<sound id="order" alias="soldat_radio_order.mp3" url="audio/units/soldat_radio/soldat_radio_order.mp3"/>
+			<sound id="sniper" alias="soldat_radio_sniper.mp3" url="audio/units/soldat_radio/soldat_radio_sniper.mp3"/>
+			<sound id="click" alias="soldat_radio_click1.mp3" url="audio/units/soldat_radio/soldat_radio_click1.mp3"/>
+			<sound id="click" alias="soldat_radio_click2.mp3" url="audio/units/soldat_radio/soldat_radio_click2.mp3"/>
+			<sound id="damage" alias="soldat_radio_damage.mp3" url="audio/units/soldat_radio/soldat_radio_damage.mp3"/>
+			<sound id="death" alias="soldat_radio_death.mp3" url="audio/units/soldat_radio/soldat_radio_death.mp3"/>
+			<sound id="fire" alias="soldat_radio_fire1.mp3" url="audio/units/soldat_radio/soldat_radio_fire1.mp3"/>
+			<sound id="fire" alias="soldat_radio_fire2.mp3" url="audio/units/soldat_radio/soldat_radio_fire2.mp3"/>
+			<sound id="kill" alias="soldat_radio_kill.mp3" url="audio/units/soldat_radio/soldat_radio_kill.mp3"/>
+			<sound id="click_tech" alias="tehnica_na_svyazi1.mp3" url="audio/units/technique/tehnica_na_svyazi1.mp3" channel="technique"/>
+			<sound id="click_tech" alias="tehnica_na_svyazi2.mp3" url="audio/units/technique/tehnica_na_svyazi2.mp3" channel="technique"/>
+			<sound id="order_tech" alias="prikaz_start_engine.mp3" url="audio/units/technique/prikaz_start_engine.mp3" channel="technique"/>
+			<sound id="death_tech" alias="tehnica_death1.mp3" url="audio/units/technique/tehnica_death1.mp3" channel="technique"/>
+			<sound id="death_tech" alias="tehnica_death2.mp3" url="audio/units/technique/tehnica_death2.mp3" channel="technique"/>
+			<sound id="death_tech" alias="tehnica_death3.mp3" url="audio/units/technique/tehnica_death3.mp3" channel="technique"/>
+			<sound id="shoot" alias="automat_multiple1.mp3" url="audio/battle/automat_multiple1.mp3" channel="battle"/>
+			<sound id="shoot" alias="automat_single2.mp3" url="audio/battle/automat_single2.mp3" channel="battle"/>
+			<sound id="shoot" alias="automat_single1.mp3" url="audio/battle/automat_single1.mp3" channel="battle"/>
+			<sound id="shoot" alias="automat_multiple2.mp3" url="audio/battle/automat_multiple2.mp3" channel="battle"/>
+		</preset>
+		<preset id="sturmovik_radio" channel="speak">
+			<sound id="order" alias="soldat_radio_order.mp3" url="audio/units/soldat_radio/soldat_radio_order.mp3"/>
+			<sound id="sniper" alias="soldat_radio_sniper.mp3" url="audio/units/soldat_radio/soldat_radio_sniper.mp3"/>
+			<sound id="click" alias="soldat_radio_click1.mp3" url="audio/units/soldat_radio/soldat_radio_click1.mp3"/>
+			<sound id="click" alias="soldat_radio_click2.mp3" url="audio/units/soldat_radio/soldat_radio_click2.mp3"/>
+			<sound id="damage" alias="soldat_radio_damage.mp3" url="audio/units/soldat_radio/soldat_radio_damage.mp3"/>
+			<sound id="death" alias="soldat_radio_death.mp3" url="audio/units/soldat_radio/soldat_radio_death.mp3"/>
+			<sound id="fire" alias="soldat_radio_fire1.mp3" url="audio/units/soldat_radio/soldat_radio_fire1.mp3"/>
+			<sound id="fire" alias="soldat_radio_fire2.mp3" url="audio/units/soldat_radio/soldat_radio_fire2.mp3"/>
+			<sound id="kill" alias="soldat_radio_kill.mp3" url="audio/units/soldat_radio/soldat_radio_kill.mp3"/>
+			<sound id="shoot" alias="automat_multiple1.mp3" url="audio/battle/automat_multiple1.mp3" channel="battle"/>
+			<sound id="shoot" alias="automat_single2.mp3" url="audio/battle/automat_single2.mp3" channel="battle"/>
+			<sound id="shoot" alias="automat_single1.mp3" url="audio/battle/automat_single1.mp3" channel="battle"/>
+			<sound id="shoot" alias="automat_multiple2.mp3" url="audio/battle/automat_multiple2.mp3" channel="battle"/>
+		</preset>
+		<preset id="soldatka_radio" channel="speak">
+			<sound id="click" alias="soldatka_radio_click1.mp3" url="audio/units/soldatka_radio/soldatka_radio_click1.mp3"/>
+			<sound id="click" alias="soldatka_radio_click2.mp3" url="audio/units/soldatka_radio/soldatka_radio_click2.mp3"/>
+			<sound id="damage" alias="soldatka_radio_damage1.mp3" url="audio/units/soldatka_radio/soldatka_radio_damage1.mp3"/>
+			<sound id="death" alias="soldatka_radio_death1.mp3" url="audio/units/soldatka_radio/soldatka_radio_death1.mp3"/>
+			<sound id="fire" alias="soldatka_radio_fire1.mp3" url="audio/units/soldatka_radio/soldatka_radio_fire1.mp3"/>
+			<sound id="kill" alias="soldatka_radio_kill1.mp3" url="audio/units/soldatka_radio/soldatka_radio_kill1.mp3"/>
+			<sound id="order" alias="soldatka_radio_order1.mp3" url="audio/units/soldatka_radio/soldatka_radio_order1.mp3"/>
+			<sound id="sniper" alias="soldatka_radio_unit1.mp3" url="audio/units/soldatka_radio/soldatka_radio_unit1.mp3"/>
+			<sound id="shoot" alias="automat_multiple1.mp3" url="audio/battle/automat_multiple1.mp3" channel="battle"/>
+			<sound id="shoot" alias="automat_single2.mp3" url="audio/battle/automat_single2.mp3" channel="battle"/>
+			<sound id="shoot" alias="automat_single1.mp3" url="audio/battle/automat_single1.mp3" channel="battle"/>
+			<sound id="shoot" alias="automat_multiple2.mp3" url="audio/battle/automat_multiple2.mp3" channel="battle"/>
+		</preset>
+		<preset id="bmp_hyena" channel="speak">
+			<sound id="order" alias="soldat_radio_order.mp3" url="audio/units/soldat_radio/soldat_radio_order.mp3"/>
+			<sound id="sniper" alias="soldat_radio_sniper.mp3" url="audio/units/soldat_radio/soldat_radio_sniper.mp3"/>
+			<sound id="click" alias="soldat_radio_click1.mp3" url="audio/units/soldat_radio/soldat_radio_click1.mp3"/>
+			<sound id="click" alias="soldat_radio_click2.mp3" url="audio/units/soldat_radio/soldat_radio_click2.mp3"/>
+			<sound id="damage" alias="soldat_radio_damage.mp3" url="audio/units/soldat_radio/soldat_radio_damage.mp3"/>
+			<sound id="death" alias="soldat_radio_death.mp3" url="audio/units/soldat_radio/soldat_radio_death.mp3"/>
+			<sound id="fire" alias="soldat_radio_fire1.mp3" url="audio/units/soldat_radio/soldat_radio_fire1.mp3"/>
+			<sound id="fire" alias="soldat_radio_fire2.mp3" url="audio/units/soldat_radio/soldat_radio_fire2.mp3"/>
+			<sound id="kill" alias="soldat_radio_kill.mp3" url="audio/units/soldat_radio/soldat_radio_kill.mp3"/>
+			<sound id="shoot" alias="bmp_attack.mp3" url="audio/battle/bmp_attack.mp3" channel="battle"/>
+		</preset>
+		<preset id="art" channel="speak">
+			<sound id="order" url="audio/units/art/order_1.mp3"/>
+			<sound id="order" url="audio/units/art/order_2.mp3"/>
+			<sound id="click" url="audio/units/art/click_1.mp3"/>
+			<sound id="click" url="audio/units/art/click_2.mp3"/>
+			<sound id="kill" url="audio/units/art/kill_1.mp3"/>
+			<sound id="kill" url="audio/units/art/kill_2.mp3"/>
+			<sound id="kill" url="audio/units/art/kill_3.mp3"/>
+			<sound id="shoot" url="audio/battle/art_attack.mp3" channel="battle"/>
+		</preset>
+		<preset id="tank" channel="speak">
+			<sound id="click" url="audio/units/tank/click_1.mp3"/>
+			<sound id="click" url="audio/units/tank/click_2.mp3"/>
+			<sound id="damage" url="audio/units/tank/damage_1.mp3"/>
+			<sound id="damage" url="audio/units/tank/damage_2.mp3"/>
+			<sound id="death" url="audio/units/tank/death_1.mp3"/>
+			<sound id="fire" url="audio/units/tank/fire_1.mp3"/>
+			<sound id="fire" url="audio/units/tank/fire_2.mp3"/>
+			<sound id="kill" url="audio/units/tank/kill_1.mp3"/>
+			<sound id="kill" url="audio/units/tank/kill_2.mp3"/>
+			<sound id="order" url="audio/units/tank/order_1.mp3"/>
+			<sound id="order" url="audio/units/tank/order_2.mp3"/>
+			<sound id="order" url="audio/units/tank/order_3.mp3"/>
+			<sound id="order" url="audio/units/tank/order_4.mp3"/>
+			<sound id="shoot" url="audio/battle/tank_attack.mp3" channel="battle"/>
+		</preset>
+		<preset id="zombie" channel="speak">
+			<sound id="shoot" alias="zombie_attack_1.mp3" url="audio/battle/zombie_attack_1.mp3" channel="battle"/>
+			<sound id="shoot" alias="zombie_attack_2.mp3" url="audio/battle/zombie_attack_2.mp3" channel="battle"/>
+			<sound id="order" alias="zombie_order.mp3" url="audio/units/zombie/zombie_order.mp3"/>
+			<sound id="death" alias="zombie_death_1.mp3" url="audio/units/zombie/zombie_death_1.mp3"/>
+			<sound id="death" alias="zombie_death_2.mp3" url="audio/units/zombie/zombie_death_2.mp3"/>
+			<sound id="click" alias="zombie_click.mp3" url="audio/units/zombie/zombie_click.mp3"/>
+			<sound id="kill" alias="soldat_radio_kill.mp3" url="audio/units/zombie/zombie_death_2.mp3"/>
+		</preset>
+		<!-- здания -->
+		<preset id="sudoverf" channel="building">
+			<sound id="click" alias="sudoverf.mp3" url="audio/buildings/sudoverf.mp3"/>
+		</preset>
+		<preset id="munition_factory" channel="building">
+			<sound id="click" alias="zavod.mp3" url="audio/buildings/zavod.mp3"/>
+		</preset>
+		<preset id="quarters" channel="building">
+			<sound id="click" alias="training_camp.mp3" url="audio/buildings/training_camp.mp3"/>
+		</preset>
+		<preset id="warehouse" channel="building">
+			<sound id="click" alias="sklad.mp3" url="audio/buildings/sklad.mp3"/>
+		</preset>
+		<preset id="mine" channel="building">
+			<sound id="click" alias="ore_shahta.mp3" url="audio/buildings/ore_shahta.mp3"/>
+		</preset>
+		<preset id="oil_derrick" channel="building">
+			<sound id="click" alias="neft_vishka.mp3" url="audio/buildings/neft_vishka.mp3"/>
+		</preset>
+		<preset id="barracks" channel="building">
+			<sound id="click" alias="barak.mp3" url="audio/buildings/barak.mp3"/>
+		</preset>
+		<preset id="defence_weapon" channel="building">
+			<sound id="shoot" alias="automat_multiple1.mp3" url="audio/battle/automat_multiple1.mp3"/>
+			<sound id="click" alias="defence_weapon.mp3" url="audio/buildings/defence_weapon.mp3"/>
+		</preset>
+		<preset id="defence_cannon" channel="building">
+			<sound id="shoot" alias="tank_shot2.mp3" url="audio/units/tank/tank_shot2.mp3"/>
+			<sound id="click" alias="defence_weapon.mp3" url="audio/buildings/defence_weapon.mp3"/>
+		</preset>
+	</presets>
+	<channels>
+		<channel id="music" volume="0.3" cooldown_event="0" cooldown_sound="0" polyphony="1" mode="0"/>
+		<channel id="ui" volume="1" cooldown_event="0" cooldown_sound="0" polyphony="5" mode="0"/>
+		<channel id="battle" volume="0.5" cooldown_event="0" cooldown_sound="0" polyphony="5" mode="0"/>
+		<channel id="technique" volume="0.7" cooldown_event="0" cooldown_sound="0" polyphony="5" mode="0"/>
+		<channel id="building" volume="1" cooldown_event="5" cooldown_sound="5" polyphony="5" mode="1"/>
+		<channel id="speak" volume="0.6" cooldown_event="10" cooldown_sound="5" polyphony="1" mode="1"/>
+	</channels>
+</sounds>

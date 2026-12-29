@@ -1,0 +1,10 @@
+<!-- edited with XMLSpy v2011 sp1 (http://www.altova.com) by ey (ey) -->
+<actions xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../data/units.xsd">
+	<action1>
+		<comment>Starter pack</comment>
+		<realMoney>250</realMoney>
+		<playMoney>5000</playMoney>
+		<fuel>400</fuel>
+		<startAfterQuest>15</startAfterQuest>
+	</action1>
+</actions>

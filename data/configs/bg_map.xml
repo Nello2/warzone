@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- edited with XMLSpy v2011 rel. 2 (http://www.altova.com) by TeaM DJiNN (TeaM DJiNN) -->
+<bg_map>
+	<bg_item id="7000">
+		<type>water</type>
+		<color>0</color>
+		<connectorId>0</connectorId>
+		<gridPlace>1</gridPlace>
+		<layer>0</layer>
+		<width>1</width>
+		<height>1</height>
+		<model>bc_tiles_001_sea_01</model>
+	</bg_item>
+	<bg_item id="7001">
+		<type>land</type>
+		<color>ffff00</color>
+		<connectorId>10</connectorId>
+		<gridPlace>1</gridPlace>
+		<layer>1</layer>
+		<width>1</width>
+		<height>1</height>
+		<model>bc_tiles_001_ground_02</model>
+		<canSpawnBuilding>1</canSpawnBuilding>
+	</bg_item>
+	<bg_item id="7002">
+		<type>land</type>
+		<color>00ff00</color>
+		<connectorId>11</connectorId>
+		<gridPlace>1</gridPlace>
+		<layer>1</layer>
+		<width>1</width>
+		<height>1</height>
+		<model>bc_tiles_001_grass_03</model>
+		<canSpawnBuilding>1</canSpawnBuilding>
+	</bg_item>
+	<bg_item id="7003">
+		<type>default</type>
+		<gridPlace>0</gridPlace>
+		<layer>2</layer>
+		<width>0</width>
+		<height>0</height>
+		<model>bc_tiles_005_grass_01_se</model>
+		<canSpawnBuilding>1</canSpawnBuilding>
+	</bg_item>
+	<bg_item id="7004">
+		<type>default</type>
+		<gridPlace>0</gridPlace>
+		<layer>2</layer>
+		<width>0</width>
+		<height>0</height>
+		<model>bc_tiles_005_grass_01_sw</model>
+		<canSpawnBuilding>1</canSpawnBuilding>
+	</bg_item>
+	<bg_item id="7005">
+		<type>default</type>
+		<gridPlace>0</gridPlace>
+		<layer>2</layer>
+		<width>0</width>
+		<height>0</height>
+		<model>bc_tiles_006_flowers_01_se</model>
+		<canSpawnBuilding>1</canSpawnBuilding>
+	</bg_item>
+	<bg_item id="7006">
+		<type>default</type>
+		<gridPlace>0</gridPlace>
+		<layer>2</layer>
+		<width>0</width>
+		<height>0</height>
+		<model>bc_tiles_005_ground_01_se</model>
+		<canSpawnBuilding>1</canSpawnBuilding>
+	</bg_item>
+	<bg_item id="7007">
+		<type>default</type>
+		<gridPlace>0</gridPlace>
+		<layer>2</layer>
+		<width>0</width>
+		<height>0</height>
+		<model>bc_tiles_005_ground_01_sw</model>
+		<canSpawnBuilding>1</canSpawnBuilding>
+	</bg_item>
+</bg_map>

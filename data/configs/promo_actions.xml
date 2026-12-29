@@ -1,0 +1,168 @@
+<!-- edited with XMLSpy v2011 rel. 2 (http://www.altova.com) by TeaM DJiNN (TeaM DJiNN) -->
+<promoActionData>
+	<segmentsLevels>
+		<segment>
+			<cashPackSale>80</cashPackSale>
+			<bankSale>80</bankSale>
+			<bankCashFactor>3</bankCashFactor>
+			<upgradePackSale>80</upgradePackSale>
+			<expandPackSale>80</expandPackSale>
+			<cashPackValue>500</cashPackValue>
+			<USDLevel>5</USDLevel>
+			<levels>
+				<level>5</level>
+			</levels>
+		</segment>
+		<segment>
+			<cashPackSale>40</cashPackSale>
+			<bankSale>0</bankSale>
+			<bankCashFactor>1.5</bankCashFactor>
+			<upgradePackSale>40</upgradePackSale>
+			<expandPackSale>30</expandPackSale>
+			<cashPackValue>500</cashPackValue>
+			<USDLevel>5</USDLevel>
+			<levels>
+				<level>5</level>
+			</levels>
+		</segment>
+		<segment>
+			<cashPackSale>40</cashPackSale>
+			<bankSale>0</bankSale>
+			<bankCashFactor>1.5</bankCashFactor>
+			<upgradePackSale>40</upgradePackSale>
+			<expandPackSale>30</expandPackSale>
+			<cashPackValue>500</cashPackValue>
+			<USDLevel>5</USDLevel>
+			<levels>
+				<level>5</level>
+			</levels>
+		</segment>
+		<segment>
+			<cashPackSale>30</cashPackSale>
+			<bankSale>0</bankSale>
+			<bankCashFactor>1</bankCashFactor>
+			<upgradePackSale>30</upgradePackSale>
+			<expandPackSale>20</expandPackSale>
+			<cashPackValue>1200</cashPackValue>
+			<USDLevel>10</USDLevel>
+			<levels>
+				<level>10</level>
+				<level>15</level>
+				<level>20</level>
+			</levels>
+		</segment>
+		<segment>
+			<cashPackSale>20</cashPackSale>
+			<bankSale>0</bankSale>
+			<bankCashFactor>1</bankCashFactor>
+			<upgradePackSale>20</upgradePackSale>
+			<expandPackSale>10</expandPackSale>
+			<cashPackValue>3300</cashPackValue>
+			<USDLevel>25</USDLevel>
+			<levels>
+				<level>25</level>
+				<level>50</level>
+				<level>75</level>
+			</levels>
+		</segment>
+		<segment>
+			<cashPackSale>5</cashPackSale>
+			<bankSale>0</bankSale>
+			<bankCashFactor>1</bankCashFactor>
+			<upgradePackSale>5</upgradePackSale>
+			<expandPackSale>0</expandPackSale>
+			<cashPackValue>15000</cashPackValue>
+			<USDLevel>100</USDLevel>
+			<levels>
+				<level>100</level>
+			</levels>
+		</segment>
+	</segmentsLevels>
+	<purchasesIds>
+		<sale value="0">
+			<purchase price="99.99" type="401" id="promo_100" id_hd="promo_100_hd"/>
+		</sale>
+		<sale value="5">
+			<purchase price="94.99" type="402" id="promo_95" id_hd="promo_95_hd"/>
+			<purchase price="99.99" type="400" id="promo_100" id_hd="promo_100_hd"/>
+		</sale>
+		<sale value="10">
+			<purchase price="24.99" type="401" id="promo_25" id_hd="promo_25_hd"/>
+			<purchase price="29.99" type="401" id="promo_30" id_hd="promo_30_hd"/>
+			<purchase price="34.99" type="401" id="promo_35" id_hd="promo_35_hd"/>
+			<purchase price="39.99" type="401" id="promo_40" id_hd="promo_40_hd"/>
+			<purchase price="44.99" type="401" id="promo_45" id_hd="promo_45_hd"/>
+			<purchase price="49.99" type="401" id="promo_50" id_hd="promo_50_hd"/>
+			<purchase price="54.99" type="401" id="promo_55" id_hd="promo_55_hd"/>
+			<purchase price="59.99" type="401" id="promo_60" id_hd="promo_60_hd"/>
+			<purchase price="64.99" type="401" id="promo_65" id_hd="promo_65_hd"/>
+			<purchase price="69.99" type="401" id="promo_70" id_hd="promo_70_hd"/>
+			<purchase price="74.99" type="401" id="promo_75" id_hd="promo_75_hd"/>
+			<purchase price="79.99" type="401" id="promo_80" id_hd="promo_80_hd"/>
+			<purchase price="84.99" type="401" id="promo_85" id_hd="promo_85_hd"/>
+			<purchase price="89.99" type="401" id="promo_90" id_hd="promo_90_hd"/>
+			<purchase price="94.99" type="401" id="promo_95" id_hd="promo_95_hd"/>
+		</sale>
+		<sale value="20">
+			<purchase price="19.99" type="402" id="promo_20" id_hd="promo_20_hd"/>
+			<purchase price="24.99" type="400" id="promo_25" id_hd="promo_25_hd"/>
+			<purchase price="29.99" type="400" id="promo_30" id_hd="promo_30_hd"/>
+			<purchase price="34.99" type="400" id="promo_35" id_hd="promo_35_hd"/>
+			<purchase price="39.99" type="400" id="promo_40" id_hd="promo_40_hd"/>
+			<purchase price="44.99" type="400" id="promo_45" id_hd="promo_45_hd"/>
+			<purchase price="49.99" type="400" id="promo_50" id_hd="promo_50_hd"/>
+			<purchase price="54.99" type="400" id="promo_55" id_hd="promo_55_hd"/>
+			<purchase price="59.99" type="400" id="promo_60" id_hd="promo_60_hd"/>
+			<purchase price="64.99" type="400" id="promo_65" id_hd="promo_65_hd"/>
+			<purchase price="69.99" type="400" id="promo_70" id_hd="promo_70_hd"/>
+			<purchase price="74.99" type="400" id="promo_75" id_hd="promo_75_hd"/>
+			<purchase price="79.99" type="400" id="promo_80" id_hd="promo_80_hd"/>
+			<purchase price="84.99" type="400" id="promo_85" id_hd="promo_85_hd"/>
+			<purchase price="89.99" type="400" id="promo_90" id_hd="promo_90_hd"/>
+			<purchase price="94.99" type="400" id="promo_95" id_hd="promo_95_hd"/>
+			<purchase price="9.99"  type="401" id="promo_10" id_hd="promo_10_hd"/>
+			<purchase price="14.99" type="401" id="promo_15" id_hd="promo_15_hd"/>
+			<purchase price="19.99" type="401" id="promo_20" id_hd="promo_20_hd"/>
+		</sale>
+		<sale value="30">
+			<purchase price="6.99"  type="402" id="promo_7" id_hd="promo_7_hd"/>
+			<purchase price="9.99"  type="400" id="promo_10" id_hd="promo_10_hd"/>
+			<purchase price="14.99" type="400" id="promo_15" id_hd="promo_15_hd"/>
+			<purchase price="19.99" type="400" id="promo_20" id_hd="promo_20_hd"/>
+			<purchase price="4.99"  type="401" id="promo_5" id_hd="promo_5_hd"/>
+			<purchase price="5.99"  type="401" id="promo_6" id_hd="promo_6_hd"/>
+			<purchase price="6.99"  type="401" id="promo_7" id_hd="promo_7_hd"/>
+			<purchase price="7.99"  type="401" id="promo_8" id_hd="promo_8_hd"/>
+			<purchase price="8.99"  type="401" id="promo_9" id_hd="promo_9_hd"/>
+		</sale>
+		<sale value="40">
+			<purchase price="2.99" type="402" id="promo_3" id_hd="promo_3_hd"/>
+			<purchase price="4.99" type="400" id="promo_5" id_hd="promo_5_hd"/>
+			<purchase price="5.99" type="400" id="promo_6" id_hd="promo_6_hd"/>
+			<purchase price="6.99" type="400" id="promo_7" id_hd="promo_7_hd"/>
+			<purchase price="7.99" type="400" id="promo_8" id_hd="promo_8_hd"/>
+			<purchase price="8.99" type="400" id="promo_9" id_hd="promo_9_hd"/>
+		</sale>
+		<sale value="80">
+			<purchase price="0.99" type="402" id="promo_1" id_hd="promo_1_hd"/>
+			<purchase price="4.99" type="400" id="promo_5" id_hd="promo_5_hd"/>
+			<purchase price="4.99" type="401" id="promo_5" id_hd="promo_5_hd"/>
+			<bank>
+				<bankCoins>
+					<purchase price="19.99" type="403" id="promo_20" id_hd="promo_20_hd"/>
+					<purchase price="9.99" type="403" id="promo_10" id_hd="promo_10_hd"/>
+					<purchase price="4.99" type="403" id="promo_5" id_hd="promo_5_hd"/>
+					<purchase price="1.99" type="403" id="promo_2" id_hd="promo_2_hd"/>
+					<purchase price="0.99" type="403" id="promo_1" id_hd="promo_1_hd"/>
+				</bankCoins>
+				<bankWarbonds>
+					<purchase price="19.99" type="403" id="promo_20" id_hd="promo_20_hd"/>
+					<purchase price="9.99" type="403" id="promo_10" id_hd="promo_10_hd"/>
+					<purchase price="4.99" type="403" id="promo_5" id_hd="promo_5_hd"/>
+					<purchase price="1.99" type="403" id="promo_2" id_hd="promo_2_hd"/>
+					<purchase price="0.99" type="403" id="promo_1" id_hd="promo_1_hd"/>
+				</bankWarbonds>
+			</bank>
+		</sale>
+	</purchasesIds>
+</promoActionData>

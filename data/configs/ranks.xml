@@ -1,0 +1,573 @@
+<!-- edited with XMLSpy v2011 sp1 (http://www.altova.com) by ey (ey) -->
+<ranks xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../data/ranks.xsd">
+	<rank id="0">
+		<alias>Рядовой</alias>
+		<honor>0</honor>
+		<icon>bc_gui_050_private_strap_icon</icon>
+		<icon_rank>1</icon_rank>
+	</rank>
+	<rank id="1">
+		<alias>Рядовой</alias>
+		<honor>100</honor>
+		<icon>bc_gui_050_private_strap_icon</icon>
+		<icon_rank>2</icon_rank>
+	</rank>
+	<rank id="2">
+		<alias>Рядовой</alias>
+		<honor>225</honor>
+		<icon>bc_gui_050_private_strap_icon</icon>
+		<icon_rank>3</icon_rank>
+	</rank>
+	<rank id="3">
+		<alias>Рядовой</alias>
+		<honor>375</honor>
+		<icon>bc_gui_050_private_strap_icon</icon>
+		<icon_rank>4</icon_rank>
+	</rank>
+	<rank id="4">
+		<alias>Рядовой</alias>
+		<honor>550</honor>
+		<icon>bc_gui_050_private_strap_icon</icon>
+		<icon_rank>5</icon_rank>
+	</rank>
+	<rank id="5">
+		<alias>Ефрейтор</alias>
+		<honor>750</honor>
+		<icon>bc_gui_050_lancecorporal_strap_icon</icon>
+		<icon_rank>1</icon_rank>
+	</rank>
+	<rank id="6">
+		<alias>Ефрейтор</alias>
+		<honor>975</honor>
+		<icon>bc_gui_050_lancecorporal_strap_icon</icon>
+		<icon_rank>2</icon_rank>
+	</rank>
+	<rank id="7">
+		<alias>Ефрейтор</alias>
+		<honor>1225</honor>
+		<icon>bc_gui_050_lancecorporal_strap_icon</icon>
+		<icon_rank>3</icon_rank>
+	</rank>
+	<rank id="8">
+		<alias>Ефрейтор</alias>
+		<honor>1500</honor>
+		<icon>bc_gui_050_lancecorporal_strap_icon</icon>
+		<icon_rank>4</icon_rank>
+	</rank>
+	<rank id="9">
+		<alias>Ефрейтор</alias>
+		<honor>1800</honor>
+		<icon>bc_gui_050_lancecorporal_strap_icon</icon>
+		<icon_rank>5</icon_rank>
+	</rank>
+	<rank id="10">
+		<alias>Младший сержант</alias>
+		<honor>2125</honor>
+		<icon>bc_gui_050_lancesergeant_strap_icon</icon>
+		<icon_rank>1</icon_rank>
+	</rank>
+	<rank id="11">
+		<alias>Младший сержант</alias>
+		<honor>2475</honor>
+		<icon>bc_gui_050_lancesergeant_strap_icon</icon>
+		<icon_rank>2</icon_rank>
+	</rank>
+	<rank id="12">
+		<alias>Младший сержант</alias>
+		<honor>2850</honor>
+		<icon>bc_gui_050_lancesergeant_strap_icon</icon>
+		<icon_rank>3</icon_rank>
+	</rank>
+	<rank id="13">
+		<alias>Младший сержант</alias>
+		<honor>3250</honor>
+		<icon>bc_gui_050_lancesergeant_strap_icon</icon>
+		<icon_rank>4</icon_rank>
+	</rank>
+	<rank id="14">
+		<alias>Младший сержант</alias>
+		<honor>3675</honor>
+		<icon>bc_gui_050_lancesergeant_strap_icon</icon>
+		<icon_rank>5</icon_rank>
+	</rank>
+	<rank id="15">
+		<alias>Сержант</alias>
+		<honor>4125</honor>
+		<icon>bc_gui_050_sergeant_strap_icon</icon>
+		<icon_rank>1</icon_rank>
+	</rank>
+	<rank id="16">
+		<alias>Сержант</alias>
+		<honor>4600</honor>
+		<icon>bc_gui_050_sergeant_strap_icon</icon>
+		<icon_rank>2</icon_rank>
+	</rank>
+	<rank id="17">
+		<alias>Сержант</alias>
+		<honor>5100</honor>
+		<icon>bc_gui_050_sergeant_strap_icon</icon>
+		<icon_rank>3</icon_rank>
+	</rank>
+	<rank id="18">
+		<alias>Сержант</alias>
+		<honor>5625</honor>
+		<icon>bc_gui_050_sergeant_strap_icon</icon>
+		<icon_rank>4</icon_rank>
+	</rank>
+	<rank id="19">
+		<alias>Сержант</alias>
+		<honor>6175</honor>
+		<icon>bc_gui_050_sergeant_strap_icon</icon>
+		<icon_rank>5</icon_rank>
+	</rank>
+	<rank id="20">
+		<alias>Старший сержант</alias>
+		<honor>6750</honor>
+		<icon>bc_gui_050_staffsergeant_strap_icon</icon>
+		<icon_rank>1</icon_rank>
+	</rank>
+	<rank id="21">
+		<alias>Старший сержант</alias>
+		<honor>7350</honor>
+		<icon>bc_gui_050_staffsergeant_strap_icon</icon>
+		<icon_rank>2</icon_rank>
+	</rank>
+	<rank id="22">
+		<alias>Старший сержант</alias>
+		<honor>7975</honor>
+		<icon>bc_gui_050_staffsergeant_strap_icon</icon>
+		<icon_rank>3</icon_rank>
+	</rank>
+	<rank id="23">
+		<alias>Старший сержант</alias>
+		<honor>8625</honor>
+		<icon>bc_gui_050_staffsergeant_strap_icon</icon>
+		<icon_rank>4</icon_rank>
+	</rank>
+	<rank id="24">
+		<alias>Старший сержант</alias>
+		<honor>9300</honor>
+		<icon>bc_gui_050_staffsergeant_strap_icon</icon>
+		<icon_rank>5</icon_rank>
+	</rank>
+	<rank id="25">
+		<alias>Старшина</alias>
+		<honor>10000</honor>
+		<icon>bc_gui_050_petty_officer_strap_icon</icon>
+		<icon_rank>1</icon_rank>
+	</rank>
+	<rank id="26">
+		<alias>Старшина</alias>
+		<honor>10725</honor>
+		<icon>bc_gui_050_petty_officer_strap_icon</icon>
+		<icon_rank>2</icon_rank>
+	</rank>
+	<rank id="27">
+		<alias>Старшина</alias>
+		<honor>11475</honor>
+		<icon>bc_gui_050_petty_officer_strap_icon</icon>
+		<icon_rank>3</icon_rank>
+	</rank>
+	<rank id="28">
+		<alias>Старшина</alias>
+		<honor>12250</honor>
+		<icon>bc_gui_050_petty_officer_strap_icon</icon>
+		<icon_rank>4</icon_rank>
+	</rank>
+	<rank id="29">
+		<alias>Старшина</alias>
+		<honor>13050</honor>
+		<icon>bc_gui_050_petty_officer_strap_icon</icon>
+		<icon_rank>5</icon_rank>
+	</rank>
+	<rank id="30">
+		<alias>Прапорщик</alias>
+		<honor>13875</honor>
+		<icon>bc_gui_050_ensign_strap_icon</icon>
+		<icon_rank>1</icon_rank>
+	</rank>
+	<rank id="31">
+		<alias>Прапорщик</alias>
+		<honor>14725</honor>
+		<icon>bc_gui_050_ensign_strap_icon</icon>
+		<icon_rank>2</icon_rank>
+	</rank>
+	<rank id="32">
+		<alias>Прапорщик</alias>
+		<honor>15600</honor>
+		<icon>bc_gui_050_ensign_strap_icon</icon>
+		<icon_rank>3</icon_rank>
+	</rank>
+	<rank id="33">
+		<alias>Прапорщик</alias>
+		<honor>16500</honor>
+		<icon>bc_gui_050_ensign_strap_icon</icon>
+		<icon_rank>4</icon_rank>
+	</rank>
+	<rank id="34">
+		<alias>Прапорщик</alias>
+		<honor>17425</honor>
+		<icon>bc_gui_050_ensign_strap_icon</icon>
+		<icon_rank>5</icon_rank>
+	</rank>
+	<rank id="35">
+		<alias>Старший прапорщик</alias>
+		<honor>18375</honor>
+		<icon>bc_gui_050_seniorensign_strap_icon</icon>
+		<icon_rank>1</icon_rank>
+	</rank>
+	<rank id="36">
+		<alias>Старший прапорщик</alias>
+		<honor>19350</honor>
+		<icon>bc_gui_050_seniorensign_strap_icon</icon>
+		<icon_rank>2</icon_rank>
+	</rank>
+	<rank id="37">
+		<alias>Старший прапорщик</alias>
+		<honor>20350</honor>
+		<icon>bc_gui_050_seniorensign_strap_icon</icon>
+		<icon_rank>3</icon_rank>
+	</rank>
+	<rank id="38">
+		<alias>Старший прапорщик</alias>
+		<honor>21375</honor>
+		<icon>bc_gui_050_seniorensign_strap_icon</icon>
+		<icon_rank>4</icon_rank>
+	</rank>
+	<rank id="39">
+		<alias>Старший прапорщик</alias>
+		<honor>22425</honor>
+		<icon>bc_gui_050_seniorensign_strap_icon</icon>
+		<icon_rank>5</icon_rank>
+	</rank>
+	<rank id="40">
+		<alias>Младший лейтенант</alias>
+		<honor>23500</honor>
+		<icon>bc_gui_050_sublieutenant_strap_icon</icon>
+		<icon_rank>1</icon_rank>
+	</rank>
+	<rank id="41">
+		<alias>Младший лейтенант</alias>
+		<honor>24600</honor>
+		<icon>bc_gui_050_sublieutenant_strap_icon</icon>
+		<icon_rank>2</icon_rank>
+	</rank>
+	<rank id="42">
+		<alias>Младший лейтенант</alias>
+		<honor>25725</honor>
+		<icon>bc_gui_050_sublieutenant_strap_icon</icon>
+		<icon_rank>3</icon_rank>
+	</rank>
+	<rank id="43">
+		<alias>Младший лейтенант</alias>
+		<honor>26875</honor>
+		<icon>bc_gui_050_sublieutenant_strap_icon</icon>
+		<icon_rank>4</icon_rank>
+	</rank>
+	<rank id="44">
+		<alias>Младший лейтенант</alias>
+		<honor>28050</honor>
+		<icon>bc_gui_050_sublieutenant_strap_icon</icon>
+		<icon_rank>5</icon_rank>
+	</rank>
+	<rank id="45">
+		<alias>Лейтенант</alias>
+		<honor>29250</honor>
+		<icon>bc_gui_050_lieutenant_strap_icon</icon>
+		<icon_rank>1</icon_rank>
+	</rank>
+	<rank id="46">
+		<alias>Лейтенант</alias>
+		<honor>30475</honor>
+		<icon>bc_gui_050_lieutenant_strap_icon</icon>
+		<icon_rank>2</icon_rank>
+	</rank>
+	<rank id="47">
+		<alias>Лейтенант</alias>
+		<honor>31725</honor>
+		<icon>bc_gui_050_lieutenant_strap_icon</icon>
+		<icon_rank>3</icon_rank>
+	</rank>
+	<rank id="48">
+		<alias>Лейтенант</alias>
+		<honor>33000</honor>
+		<icon>bc_gui_050_lieutenant_strap_icon</icon>
+		<icon_rank>4</icon_rank>
+	</rank>
+	<rank id="49">
+		<alias>Лейтенант</alias>
+		<honor>34300</honor>
+		<icon>bc_gui_050_lieutenant_strap_icon</icon>
+		<icon_rank>5</icon_rank>
+	</rank>
+	<rank id="50">
+		<alias>Старший лейтенант</alias>
+		<honor>35625</honor>
+		<icon>bc_gui_050_juniot_lieutenant_strap_icon</icon>
+		<icon_rank>1</icon_rank>
+	</rank>
+	<rank id="51">
+		<alias>Старший лейтенант</alias>
+		<honor>36975</honor>
+		<icon>bc_gui_050_juniot_lieutenant_strap_icon</icon>
+		<icon_rank>2</icon_rank>
+	</rank>
+	<rank id="52">
+		<alias>Старший лейтенант</alias>
+		<honor>38350</honor>
+		<icon>bc_gui_050_juniot_lieutenant_strap_icon</icon>
+		<icon_rank>3</icon_rank>
+	</rank>
+	<rank id="53">
+		<alias>Старший лейтенант</alias>
+		<honor>39750</honor>
+		<icon>bc_gui_050_juniot_lieutenant_strap_icon</icon>
+		<icon_rank>4</icon_rank>
+	</rank>
+	<rank id="54">
+		<alias>Старший лейтенант</alias>
+		<honor>41175</honor>
+		<icon>bc_gui_050_juniot_lieutenant_strap_icon</icon>
+		<icon_rank>5</icon_rank>
+	</rank>
+	<rank id="55">
+		<alias>Капитан</alias>
+		<honor>42625</honor>
+		<icon>bc_gui_050_captain_strap_icon</icon>
+		<icon_rank>1</icon_rank>
+	</rank>
+	<rank id="56">
+		<alias>Капитан</alias>
+		<honor>44100</honor>
+		<icon>bc_gui_050_captain_strap_icon</icon>
+		<icon_rank>2</icon_rank>
+	</rank>
+	<rank id="57">
+		<alias>Капитан</alias>
+		<honor>45600</honor>
+		<icon>bc_gui_050_captain_strap_icon</icon>
+		<icon_rank>3</icon_rank>
+	</rank>
+	<rank id="58">
+		<alias>Капитан</alias>
+		<honor>47125</honor>
+		<icon>bc_gui_050_captain_strap_icon</icon>
+		<icon_rank>4</icon_rank>
+	</rank>
+	<rank id="59">
+		<alias>Капитан</alias>
+		<honor>48675</honor>
+		<icon>bc_gui_050_captain_strap_icon</icon>
+		<icon_rank>5</icon_rank>
+	</rank>
+	<rank id="60">
+		<alias>Майор</alias>
+		<honor>50250</honor>
+		<icon>bc_gui_050_major_strap_icon</icon>
+		<icon_rank>1</icon_rank>
+	</rank>
+	<rank id="61">
+		<alias>Майор</alias>
+		<honor>51850</honor>
+		<icon>bc_gui_050_major_strap_icon</icon>
+		<icon_rank>2</icon_rank>
+	</rank>
+	<rank id="62">
+		<alias>Майор</alias>
+		<honor>53475</honor>
+		<icon>bc_gui_050_major_strap_icon</icon>
+		<icon_rank>3</icon_rank>
+	</rank>
+	<rank id="63">
+		<alias>Майор</alias>
+		<honor>55125</honor>
+		<icon>bc_gui_050_major_strap_icon</icon>
+		<icon_rank>4</icon_rank>
+	</rank>
+	<rank id="64">
+		<alias>Майор</alias>
+		<honor>56800</honor>
+		<icon>bc_gui_050_major_strap_icon</icon>
+		<icon_rank>5</icon_rank>
+	</rank>
+	<rank id="65">
+		<alias>Подполковник</alias>
+		<honor>58500</honor>
+		<icon>bc_gui_050_LtCol_strap_icon</icon>
+		<icon_rank>1</icon_rank>
+	</rank>
+	<rank id="66">
+		<alias>Подполковник</alias>
+		<honor>60225</honor>
+		<icon>bc_gui_050_LtCol_strap_icon</icon>
+		<icon_rank>2</icon_rank>
+	</rank>
+	<rank id="67">
+		<alias>Подполковник</alias>
+		<honor>61975</honor>
+		<icon>bc_gui_050_LtCol_strap_icon</icon>
+		<icon_rank>3</icon_rank>
+	</rank>
+	<rank id="68">
+		<alias>Подполковник</alias>
+		<honor>63750</honor>
+		<icon>bc_gui_050_LtCol_strap_icon</icon>
+		<icon_rank>4</icon_rank>
+	</rank>
+	<rank id="69">
+		<alias>Подполковник</alias>
+		<honor>65550</honor>
+		<icon>bc_gui_050_LtCol_strap_icon</icon>
+		<icon_rank>5</icon_rank>
+	</rank>
+	<rank id="70">
+		<alias>Полковник</alias>
+		<honor>67375</honor>
+		<icon>bc_gui_050_colonel_strap_icon</icon>
+		<icon_rank>1</icon_rank>
+	</rank>
+	<rank id="71">
+		<alias>Полковник</alias>
+		<honor>69225</honor>
+		<icon>bc_gui_050_colonel_strap_icon</icon>
+		<icon_rank>2</icon_rank>
+	</rank>
+	<rank id="72">
+		<alias>Полковник</alias>
+		<honor>71100</honor>
+		<icon>bc_gui_050_colonel_strap_icon</icon>
+		<icon_rank>3</icon_rank>
+	</rank>
+	<rank id="73">
+		<alias>Полковник</alias>
+		<honor>73000</honor>
+		<icon>bc_gui_050_colonel_strap_icon</icon>
+		<icon_rank>4</icon_rank>
+	</rank>
+	<rank id="74">
+		<alias>Полковник</alias>
+		<honor>74925</honor>
+		<icon>bc_gui_050_colonel_strap_icon</icon>
+		<icon_rank>5</icon_rank>
+	</rank>
+	<rank id="75">
+		<alias>Генерал-майор</alias>
+		<honor>76875</honor>
+		<icon>bc_gui_050_majorgeneral_strap_icon</icon>
+		<icon_rank>1</icon_rank>
+	</rank>
+	<rank id="76">
+		<alias>Генерал-майор</alias>
+		<honor>78850</honor>
+		<icon>bc_gui_050_majorgeneral_strap_icon</icon>
+		<icon_rank>2</icon_rank>
+	</rank>
+	<rank id="77">
+		<alias>Генерал-майор</alias>
+		<honor>80850</honor>
+		<icon>bc_gui_050_majorgeneral_strap_icon</icon>
+		<icon_rank>3</icon_rank>
+	</rank>
+	<rank id="78">
+		<alias>Генерал-майор</alias>
+		<honor>82875</honor>
+		<icon>bc_gui_050_majorgeneral_strap_icon</icon>
+		<icon_rank>4</icon_rank>
+	</rank>
+	<rank id="79">
+		<alias>Генерал-майор</alias>
+		<honor>84925</honor>
+		<icon>bc_gui_050_majorgeneral_strap_icon</icon>
+		<icon_rank>5</icon_rank>
+	</rank>
+	<rank id="80">
+		<alias>Генерал-лейтенант</alias>
+		<honor>87000</honor>
+		<icon>bc_gui_050_ltgeneral_strap_icon</icon>
+		<icon_rank>1</icon_rank>
+	</rank>
+	<rank id="81">
+		<alias>Генерал-лейтенант</alias>
+		<honor>89100</honor>
+		<icon>bc_gui_050_ltgeneral_strap_icon</icon>
+		<icon_rank>2</icon_rank>
+	</rank>
+	<rank id="82">
+		<alias>Генерал-лейтенант</alias>
+		<honor>91225</honor>
+		<icon>bc_gui_050_ltgeneral_strap_icon</icon>
+		<icon_rank>3</icon_rank>
+	</rank>
+	<rank id="83">
+		<alias>Генерал-лейтенант</alias>
+		<honor>93375</honor>
+		<icon>bc_gui_050_ltgeneral_strap_icon</icon>
+		<icon_rank>4</icon_rank>
+	</rank>
+	<rank id="84">
+		<alias>Генерал-лейтенант</alias>
+		<honor>95550</honor>
+		<icon>bc_gui_050_ltgeneral_strap_icon</icon>
+		<icon_rank>5</icon_rank>
+	</rank>
+	<rank id="85">
+		<alias>Генерал-полковник</alias>
+		<honor>97750</honor>
+		<icon>bc_gui_050_colonelgeneral_strap_icon</icon>
+		<icon_rank>1</icon_rank>
+	</rank>
+	<rank id="86">
+		<alias>Генерал-полковник</alias>
+		<honor>99975</honor>
+		<icon>bc_gui_050_colonelgeneral_strap_icon</icon>
+		<icon_rank>2</icon_rank>
+	</rank>
+	<rank id="87">
+		<alias>Генерал-полковник</alias>
+		<honor>102225</honor>
+		<icon>bc_gui_050_colonelgeneral_strap_icon</icon>
+		<icon_rank>3</icon_rank>
+	</rank>
+	<rank id="88">
+		<alias>Генерал-полковник</alias>
+		<honor>104500</honor>
+		<icon>bc_gui_050_colonelgeneral_strap_icon</icon>
+		<icon_rank>4</icon_rank>
+	</rank>
+	<rank id="89">
+		<alias>Генерал-полковник</alias>
+		<honor>106800</honor>
+		<icon>bc_gui_050_colonelgeneral_strap_icon</icon>
+		<icon_rank>5</icon_rank>
+	</rank>
+	<rank id="90">
+		<alias>Генерал армии</alias>
+		<honor>109125</honor>
+		<icon>bc_gui_050_armylgeneral_strap_icon</icon>
+		<icon_rank>1</icon_rank>
+	</rank>
+	<rank id="91">
+		<alias>Генерал армии</alias>
+		<honor>111475</honor>
+		<icon>bc_gui_050_armylgeneral_strap_icon</icon>
+		<icon_rank>2</icon_rank>
+	</rank>
+	<rank id="92">
+		<alias>Генерал армии</alias>
+		<honor>113850</honor>
+		<icon>bc_gui_050_armylgeneral_strap_icon</icon>
+		<icon_rank>3</icon_rank>
+	</rank>
+	<rank id="93">
+		<alias>Генерал армии</alias>
+		<honor>116250</honor>
+		<icon>bc_gui_050_armylgeneral_strap_icon</icon>
+		<icon_rank>4</icon_rank>
+	</rank>
+	<rank id="94">
+		<alias>Генерал армии</alias>
+		<honor>118675</honor>
+		<icon>bc_gui_050_armylgeneral_strap_icon</icon>
+		<icon_rank>5</icon_rank>
+	</rank>
+</ranks>

@@ -1,0 +1,347 @@
+<!-- edited with XMLSpy v2011 sp1 (http://www.altova.com) by ey (ey) -->
+<items xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../gamedesign/schema/special_items.xsd">
+	<item id="4000">
+		<alias>Максимум Энергии</alias>
+		<order>10</order>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>30</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<shopCategory>special</shopCategory>
+		<model>bc_gui_020_map_icons_max_energy</model>
+		<outcoming>
+			<productionItem>
+				<type>energy</type>
+				<count>max</count>
+			</productionItem>
+		</outcoming>
+	</item>
+	<item id="4001">
+		<alias>7200 монет</alias>
+		<order>20</order>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>30</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<shopCategory>special</shopCategory>
+		<model>bc_gui_001_hud_icon_playMoney1</model>
+		<outcoming>
+			<productionItem>
+				<type>playMoney</type>
+				<count>7200</count>
+			</productionItem>
+		</outcoming>
+	</item>
+	<item id="4002">
+		<alias>25000 монет</alias>
+		<order>24</order>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>100</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<shopCategory>special</shopCategory>
+		<model>bc_gui_001_hud_icon_playMoney2</model>
+		<outcoming>
+			<productionItem>
+				<type>playMoney</type>
+				<count>25000</count>
+			</productionItem>
+		</outcoming>
+	</item>
+	<item id="4014">
+		<alias>52000 монет</alias>
+		<order>28</order>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>200</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<shopCategory>special</shopCategory>
+		<model>bc_gui_001_hud_icon_playMoney3</model>
+		<outcoming>
+			<productionItem>
+				<type>playMoney</type>
+				<count>52000</count>
+			</productionItem>
+		</outcoming>
+	</item>
+	<item id="4003">
+		<alias>1110 нефти</alias>
+		<order>30</order>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>30</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<shopCategory>special</shopCategory>
+		<model>bc_gui_020_map_icons_fuel1</model>
+		<outcoming>
+			<productionItem>
+				<type>fuel</type>
+				<count>1110</count>
+			</productionItem>
+		</outcoming>
+	</item>
+	<item id="4015">
+		<alias>1900 нефти</alias>
+		<order>32</order>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>50</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<shopCategory>special</shopCategory>
+		<model>bc_gui_020_map_icons_fuel2</model>
+		<outcoming>
+			<productionItem>
+				<type>fuel</type>
+				<count>1900</count>
+			</productionItem>
+		</outcoming>
+	</item>
+	<item id="4004">
+		<alias>4000 нефти</alias>
+		<order>34</order>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>100</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<shopCategory>special</shopCategory>
+		<model>bc_gui_020_map_icons_fuel3</model>
+		<outcoming>
+			<productionItem>
+				<type>fuel</type>
+				<count>4000</count>
+			</productionItem>
+		</outcoming>
+	</item>
+	<item id="4011">
+		<alias>45 железа</alias>
+		<order>40</order>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>10</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<shopCategory>special</shopCategory>
+		<model>bc_gui_020_map_icons_iron1</model>
+		<outcoming>
+			<productionItem>
+				<type>iron</type>
+				<count>45</count>
+			</productionItem>
+		</outcoming>
+	</item>
+	<item id="4016">
+		<alias>140 железа</alias>
+		<order>42</order>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>30</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<shopCategory>special</shopCategory>
+		<model>bc_gui_020_map_icons_iron2</model>
+		<outcoming>
+			<productionItem>
+				<type>iron</type>
+				<count>140</count>
+			</productionItem>
+		</outcoming>
+	</item>
+	<item id="4005">
+		<alias>245 железа</alias>
+		<order>44</order>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>50</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<shopCategory>special</shopCategory>
+		<model>bc_gui_020_map_icons_iron3</model>
+		<outcoming>
+			<productionItem>
+				<type>iron</type>
+				<count>245</count>
+			</productionItem>
+		</outcoming>
+	</item>
+	<item id="4801">
+		<alias>Реагент I - Реагент</alias>
+		<order>10</order>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>10</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<shopCategory>special</shopCategory>
+		<model>bc_gui_020_map_icons_reagent1</model>
+		<shopView>hidden</shopView>
+	</item>
+	<item id="4802">
+		<alias>Реагент II - Концентрированный 
+реагент
+</alias>
+		<order>20</order>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>80</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<shopCategory>special</shopCategory>
+		<model>bc_gui_020_map_icons_reagent2</model>
+		<shopView>hidden</shopView>
+	</item>
+	<item id="4803">
+		<alias>Реагент III - Изотопный 
+реагент
+</alias>
+		<order>30</order>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>640</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<shopCategory>special</shopCategory>
+		<model>bc_gui_020_map_icons_reagent3</model>
+		<shopView>hidden</shopView>
+	</item>
+	<item id="4804">
+		<alias>Сталь I - сталь
+</alias>
+		<order>110</order>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>10</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<shopCategory>special</shopCategory>
+		<model>bc_gui_020_map_icons_steel1</model>
+		<shopView>hidden</shopView>
+	</item>
+	<item id="4805">
+		<alias>Сталь II - Легированная 
+сталь
+</alias>
+		<order>120</order>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>90</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<shopCategory>special</shopCategory>
+		<model>bc_gui_020_map_icons_steel2</model>
+		<shopView>hidden</shopView>
+	</item>
+	<item id="4806">
+		<alias>Сталь III - Криогенная 
+сталь
+</alias>
+		<order>130</order>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>810</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<shopCategory>special</shopCategory>
+		<model>bc_gui_020_map_icons_steel3</model>
+		<shopView>hidden</shopView>
+	</item>
+	<item id="4807">
+		<alias>Иридий (Редкий металл, выпадает из шахт с маленькой вероятностью)</alias>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>400</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<shopCategory>special</shopCategory>
+		<model>bc_gui_icons_001_items_lead_105</model>
+		<shopView>hidden</shopView>
+	</item>
+	<item id="4808">
+		<alias>Технологии врага (Выпадает из вражеских высокотехнологичных зданий)</alias>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>750</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<shopCategory>special</shopCategory>
+		<model>bc_gui_icons_001_items_draft_armor</model>
+		<shopView>hidden</shopView>
+	</item>
+	<item id="4809">
+		<alias>Наночип (Редкая бесполезная хрень)</alias>
+		<purchases>
+			<purchase id="0">
+				<purchaseItem>
+					<type>realMoney</type>
+					<count>500</count>
+				</purchaseItem>
+			</purchase>
+		</purchases>
+		<shopCategory>special</shopCategory>
+		<model>
+        
+        
+        </model>
+		<shopView>hidden</shopView>
+	</item>
+</items>
